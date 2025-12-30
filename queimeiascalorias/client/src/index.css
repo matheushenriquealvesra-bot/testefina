@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Merriweather", serif;
+  --font-body: "Open Sans", sans-serif;
+
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(150 5% 15%);
+  
+  --color-primary: hsl(142 76% 36%); /* Fresh Green */
+  --color-primary-foreground: hsl(0 0% 100%);
+  
+  --color-secondary: hsl(35 90% 60%); /* Warm Orange for CTAs */
+  --color-secondary-foreground: hsl(0 0% 100%);
+  
+  --color-muted: hsl(140 20% 96%); /* Very light mint */
+  --color-muted-foreground: hsl(150 5% 40%);
+  
+  --color-accent: hsl(142 50% 90%);
+  --color-accent-foreground: hsl(142 76% 36%);
+  
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(150 5% 15%);
+  --color-card-border: hsl(140 10% 90%);
+  
+  --color-border: hsl(140 10% 90%);
+  --color-input: hsl(140 10% 90%);
+  --color-ring: hsl(142 76% 36%);
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-body antialiased bg-background text-foreground selection:bg-primary/20;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold text-slate-900;
+  }
+}

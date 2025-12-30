@@ -1,0 +1,13 @@
+Crie uma página de vendas completa em HTML, CSS e JavaScript simples, otimizada para conversão em dispositivos móveis e desktop, para o produto digital “+500 Receitas para Diabéticos que Querem Comer Bem”. A página deve ter carregamento rápido, visual limpo, cores que transmitam saúde, confiança e bem-estar, com destaque para verde, branco e tons suaves. O foco principal é convencer pessoas diabéticas ou familiares de diabéticos de que elas podem comer bem, com segurança e prazer, sem medo de errar na alimentação.
+
+Logo no topo, apresente um título forte e claro que comunique o benefício principal, mostrando que é possível controlar a glicemia sem abrir mão do sabor. Em seguida, destaque a oferta especial “Receba antes, pague depois por apenas R$ 14,99”, deixando o preço bem visível e atraente. A copy deve ser simples, acessível e acolhedora, transmitindo segurança e praticidade, sem termos técnicos difíceis.
+
+Ao longo da página, explique que o material contém mais de 500 receitas fáceis, práticas e seguras para o dia a dia de quem tem diabetes, incluindo opções de café da manhã práticos e deliciosos, almoços equilibrados que ajudam no controle da glicemia, jantares leves e cheios de sabor, além de sucos adequados para diabéticos. Mostre que as receitas foram pensadas para evitar erros comuns na alimentação e reduzir o medo de comer certos alimentos.
+
+Inclua trechos de texto que reforcem que o material é ideal para quem quer comer bem sem complicação, economizar tempo na cozinha e ter mais tranquilidade nas refeições. Use chamadas emocionais que conectem com a dor do público, como o medo de passar mal, a insegurança ao montar pratos e a vontade de ter uma alimentação normal novamente.
+
+A página deve ter botões de chamada para ação bem destacados, levando diretamente para o WhatsApp, com textos como “Quero receber as receitas agora” ou “Receber minhas receitas em 30 segundos”. Reforce que a oferta é por tempo limitado e crie senso de urgência de forma ética e clara.
+
+Inclua uma seção explicando como funciona o acesso, deixando claro que após clicar no botão do WhatsApp a pessoa recebe as receitas rapidamente. Finalize a página com uma chamada forte, encorajando a decisão imediata, reforçando o baixo valor do investimento e os benefícios para a saúde e qualidade de vida.
+
+Todo o texto deve estar em português brasileiro, com linguagem simples, persuasiva e humana. O código deve ser organizado, fácil de editar e pronto para publicação direta no Replit, sem explicações técnicas adicionais, entregando a página como um produto final pronto para uso
